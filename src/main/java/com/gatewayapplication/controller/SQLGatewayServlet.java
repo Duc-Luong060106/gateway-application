@@ -5,12 +5,12 @@ import jakarta.servlet.http.*;
 import java.sql.*;
 import java.io.IOException;
 
-import com.gatewayapplication.db.SQLExecutor;
+import com.gatewayapplication.dao.SQLGatewayDAO;
 
 
 public class SQLGatewayServlet extends HttpServlet {
 
-    private final SQLExecutor SQLExecutor = new SQLExecutor();
+    private final SQLGatewayDAO SQLExecutor = new SQLGatewayDAO();
 
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
